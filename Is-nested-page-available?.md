@@ -1,1 +1,5 @@
 Is nested page available in Algorithms? 
+
+`TECHNICALLY NO!` 
+
+BUT WE CAN USE `CUSTOM SIDEBAR FOR CREATING OUR PAGE LISTS`
